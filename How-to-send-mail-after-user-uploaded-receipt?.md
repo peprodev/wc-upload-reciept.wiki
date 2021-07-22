@@ -1,4 +1,3 @@
-### How to send mail after user uploaded receipt? 
 
 Use code below or modify it as much as you need and copy it into your theme's function.php
 
